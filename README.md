@@ -10,13 +10,13 @@
 
 | ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------- |
 
-| \*\*Intern ID\*\*     | CITS7572                                                                                                                                          |
+| \*\*Intern ID\*\*     : CITS7572                                                                                                                                          |
 
-| \*\*Intern Name\*\*   | Joel Sujit                                                                                                                                        |
+| \*\*Intern Name\*\*   : Joel Sujit                                                                                                                                        |
 
-| \*\*Duration\*\*      | 4 Weeks                                                                                                                                           |
+| \*\*Duration\*\*      : 4 Weeks                                                                                                                                           |
 
-| \*\*Project Name\*\*  | AWS Cloud Security Auditor                                                                                                                        |
+| \*\*Project Name\*\*  : AWS Cloud Security Auditor                                                                                                                        |
 
 | \*\*Project Scope\*\* | Development of a Python-based AWS security auditing tool to identify common cloud security misconfigurations across IAM, S3, CloudTrail, and EC2. |
 
